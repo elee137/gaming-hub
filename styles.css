@@ -119,7 +119,14 @@ a {
 a:hover {
     text-decoration: underline;
 }
+h1 a {
+    color: white;
+    text-decoration: none;
+}
 
+h1 a:hover {
+    color: #00bfff;
+}
 @media (max-width: 768px) {
     body {
         margin: 10px;
