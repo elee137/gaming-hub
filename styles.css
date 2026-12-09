@@ -127,6 +127,19 @@ h1 a {
 h1 a:hover {
     color: #00bfff;
 }
+.cta-button {
+    display: inline-block;
+    background-color: #00bfff;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cta-button:hover {
+    background-color: #009acd;
+}
 @media (max-width: 768px) {
     body {
         margin: 10px;
