@@ -153,4 +153,22 @@ h1 a:hover {
     table {
         font-size: 14px;
     }
+/* Gaming Hub logo */
+
+.site-logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.site-logo:hover {
+    opacity: 0.85;
+}
+
+header h1 a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
 }
