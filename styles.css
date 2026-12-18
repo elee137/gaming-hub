@@ -155,10 +155,12 @@ h1 a:hover {
     }
 /* Gaming Hub logo */
 
-.site-logo {
-    width: 100px;
-    max-width: 100%;
+header .site-logo {
+    width: 80px;
+    max-width: 80px;
+    max-height: 80px;
     height: auto;
+    object-fit: contain;
     display: block;
     margin: 0 auto;
 }
